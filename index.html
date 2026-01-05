@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Saya</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { --primary: #3b82f6; --secondary: #2563eb; --accent: #3b82f6; --bg: #0f172a; --card: #1e293b; --border: #334155; --text: #e5e7eb; --text-secondary: #94a3b8; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+        body { background: var(--bg); color: var(--text); }
+        
+        /* Navigation */
+        nav { background: var(--card); padding: 15px; position: fixed; width: 100%; top: 0; z-index: 100; border-bottom: 1px solid var(--border); }
+        .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: center; flex-wrap: wrap; }
+        nav a { color: var(--text); text-decoration: none; margin: 0 15px; padding: 8px 16px; border-radius: 6px; transition: 0.3s; }
+        nav a:hover, nav a.active { background: rgba(255,255,255,0.06); }
+        
+        /* Sections */
+        section { padding: 100px 20px 50px; min-height: 100vh; display: none; }
+        section.active { display: block; }
+        
+        /* Cards & Containers */
+        .container { max-width: 1200px; margin: 0 auto; }
+        .card { background: var(--card)te; padding: 25px; margin: 20px 0; border-radius: 14px; border: 1px solid var(--border); }
+        .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+
+        /* Buttons */
+        .btn { display: inline-block; background: var(--primary); color: #fff; padding: 12px 24px; border: none; border-radius: 6px; cursor: pointer; text-decoration: none; transition: 0.3s; }
+        .btn:hover { background: var(--secondary); opacity: 0.95; }
+        
+        /* Forms */
+        input, textarea { width: 100%; padding: 12px; margin:  10px 0; background: #0f172a; border: 1px solid var(--border); border-radius: 6px; color: var(--text); }
+        
+        /* Footer */
+        footer { background: var(--card); color: var(--text-secondary); text-align: center; padding: 30px; margin-top: 50px; }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-container { flex-direction: column; align-items: center; }
+            nav a { margin: 5px 0; }
+            section { padding: 80px 10px 30px; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="#home" class="active">Home</a>
+            <a href="#profile">Profile</a>
+            <a href="#karya">Karya & Project</a>
+            <a href="#media">Media</a>
+            <a href="#informasi">Informasi</a>
+            <a href="#kontak">Kontak</a>
+        </div>
+    </nav>
+
+    <!-- Home -->
+    <section id="home" class="active">
+        <div class="container" style="text-align: center;">
+            <h1 style="font-size: 2.5em; color: var(--primary); margin-bottom: 20px;">Selamat Datang di Portofolio Saya</h1>
+            <p style="font-size: 1.2em; margin-bottom: 30px;">Web Developer dengan passion dalam menciptakan solusi digital yang inovatif</p>
+            <a href="#profile" class="btn" style="font-size: 1.1em;"><i class="fas fa-user"></i> Lihat Profil Saya</a>
+        </div>
+    </section>
+
+    <!-- Profile -->
+    <section id="profile">
+        <div class="container">
+            <h2 style="text-align: center; color: var(--primary); margin-bottom: 30px;">PROFILE</h2>
+            
+            <div class="grid-2">
+                <div class="card">
+                    <h3><i class="fas fa-id-card"></i> Data Diri</h3>
+                    <p><strong>Nama:</strong> Nasywan Al Muzakki</p>
+                    <p><strong>NIM:</strong> 251011701114</p>
+                    <p><strong>Kelas:</strong> 01SIFP011</p>
+                </div>
+                
+                <div class="card">
+                    <h3><i class="fas fa-code"></i> Keahlian & Minat</h3>
+                    <p><strong>Keahlian:</strong> HTML, CSS, JavaScript</p>
+                    <p><strong>Minat:</strong> Web Development</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3><i class="fas fa-briefcase"></i> Pengalaman Kerja</h3>
+                <p>Praktek Kerja Lapangan di ISTN ruang NOC (2024-2025)</p>
+            </div>
+            
+            <div class="card">
+                <h3><i class="fas fa-graduation-cap"></i> Pendidikan</h3>
+                <p>SMK Nasional Depok (2018-2022)</p>
+            </div>
+            
+            <div class="card">
+                <h3><i class="fas fa-address-book"></i> Kontak</h3>
+                <p><i class="fas fa-envelope"></i> nazwanzaki.1928@email.com</p>
+                <p><i class="fas fa-phone"></i> 0895-2146-1864</p>
+                <p><i class="fas fa-map-marker-alt"></i> Depok, Indonesia</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Karya & Project -->
+    <section id="karya">
+        <div class="container">
+            <h2 style="text-align: center; color: var(--primary); margin-bottom: 30px;">KARYA & PROJECT</h2>
+            
+            <div class="grid-2">
+                <div class="card">
+                    <h3><i class="fas fa-laptop-code"></i> Website Kalkulator Nilai Mahasiswa</h3>
+                    <p>Kalkulator untuk menghitung nilai mahasiswa</p>
+                    <p><strong>Teknologi:</strong> HTML, CSS, JavaScript</p>
+                </div>
+                
+                <div class="card">
+                    <h3><i class="fas fa-tasks"></i> Website Profil Mahasiswa</h3>
+                    <p>Menampilkan biodata, detail informasi, media sosial, keahlian / skil</p>
+                    <p><strong>Teknologi:</strong> HTML, CSS, JavaScript</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Media -->
+    <section id="media">
+        <div class="container">
+            <h2 style="text-align: center; color: var(--primary); margin-bottom: 30px;">MEDIA</h2>
+            
+            <div class="card">
+                <h3><i class="fas fa-video"></i>Video</h3>
+                <div style="background: #000; border-radius: 8px; overflow: hidden;">
+                    <iframe width="100%" height="400" src="WhatsApp Video 2025-10-26 at 19.30.12_bf3ae635.mp4" frameborder="0" allowfullscreen></iframe>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3><i class="fas fa-music"></i>Audio</h3>
+                <audio controls style="width: 100%; margin: 15px 0;">
+                    <source src="WhatsApp Audio 2025-10-26 at 19.53.33_a1d71ed0.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+            
+            <div class="card">
+                <h3><i class="fas fa-images"></i>Gambar</h3>
+                <div class="galeri-grid">
+                    <img src="Real_Madrid_CF.svg.png" width="140" alt="Gambar 1" class="gallery-item">
+                    <img src="Screenshot 2025-10-27 002932.png" width="300" alt="Gambar 2" class="gallery-item">
+                    <img src="FC_Barcelona_(crest).svg.png" width="140" alt="Gambar 3" class="gallery-item">
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3><i class="fas fa-file-pdf"></i> Dokumen PDF</h3>
+                <div style="margin: 15px 0;">
+                    <p><i class="fas fa-file"></i> <a href="#" style="color: var(--primary);">UAS.pdf</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Informasi -->
+    <section id="informasi">
+        <div class="container">
+            <h2 style="text-align: center; color: var(--primary); margin-bottom: 30px;">INFORMASI</h2>
+            
+            <div class="card">
+                <h3><i class="fas fa-cubes"></i> Layanan & Harga</h3>
+                <div class="grid-2" style="margin-top: 15px;">
+                    <div style="border: 1px solid #ddd; padding: 20px; border-radius: 8px;">
+                        <h4>Paket Dasar</h4>
+                        <p style="font-size: 1.5em; color: var(--primary);"><strong>Rp 2.500.000</strong></p>
+                        <p>✓ Website 5 halaman</p>
+                        <p>✓ Desain responsif</p>
+                        <p>✓ Form kontak</p>
+                    </div>
+                    <div style="border: 2px solid var(--primary); padding: 20px; border-radius: 8px;">
+                        <h4>Paket Profesional</h4>
+                        <p style="font-size: 1.5em; color: var(--primary);"><strong>Rp 5.000.000</strong></p>
+                        <p>✓ Semua fitur dasar</p>
+                        <p>✓ Sistem admin panel</p>
+                        <p>✓ Integrasi database</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3><i class="fas fa-chart-bar"></i> Statistik</h3>
+                <div class="grid-2" style="margin-top: 15px; text-align: center;">
+                    <div>
+                        <h4 style="font-size: 2em; color: var(--primary);">50+</h4>
+                        <p>Project Selesai</p>
+                    </div>
+                    <div>
+                        <h4 style="font-size: 2em; color: var(--primary);">45</h4>
+                        <p>Klien Puas</p>
+                    </div>
+                    <div>
+                        <h4 style="font-size: 2em; color: var(--primary);">5</h4>
+                        <p>Tahun Pengalaman</p>
+                    </div>
+                    <div>
+                        <h4 style="font-size: 2em; color: var(--primary);">98%</h4>
+                        <p>Tingkat Kepuasan</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3><i class="fas fa-history"></i> Timeline Perkembangan</h3>
+                <div style="margin-top: 15px; padding-left: 20px; border-left: 3px solid var(--primary);">
+                    <div style="margin-bottom: 25px;">
+                        <strong>2023</strong>
+                        <p>Belajar HTML</p>
+                    </div>
+                    <div style="margin-bottom: 25px;">
+                        <strong>2025</strong>
+                        <p>Belajar css</p>
+                    </div>
+                    <div style="margin-bottom: 25px;">
+                        <strong>2025</strong>
+                        <p>Belajar JavaScript</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3><i class="fas fa-question-circle"></i> Pertanyaan Umum</h3>
+                <div style="margin-top: 15px;">
+                    <p><strong>Q: Berapa lama pengerjaan website?</strong></p>
+                    <p>A: 2-3 minggu untuk website sederhana</p>
+                    <hr style="margin: 15px 0;">
+                    <p><strong>Q: Apakah website responsif?</strong></p>
+                    <p>A: Ya, semua website responsif</p>
+                    <hr style="margin: 15px 0;">
+                    <p><strong>Q: Apakah ada maintenance?</strong></p>
+                    <p>A: Tersedia paket maintenance tambahan</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak">
+        <div class="container">
+            <h2 style="text-align: center; color: var(--primary); margin-bottom: 30px;">KONTAK</h2>
+            
+            <div class="grid-2">
+                <div>
+                    <div class="card">
+                        <h3><i class="fas fa-info-circle"></i> Informasi Kontak</h3>
+                        <p><i class="fas fa-envelope"></i> nazwanzaki.1928@email.com</p>
+                        <p><i class="fas fa-phone"></i> 0895-2146-1864</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Depok, Indonesia</p>
+                        <p><i class="fas fa-clock"></i> Senin-Jumat: 09.00-17.00 WIB</p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3><i class="fas fa-share-alt"></i> Media Sosial</h3>
+                        <div style="display: flex; gap: 15px; margin-top: 15px;">
+                            <a href="#" style="color: #0077b5;"><i class="fab fa-linkedin fa-2x"></i></a>
+                            <a href="#" style="color: #e4405f;"><i class="fab fa-instagram fa-2x"></i></a>
+                            <a href="#" style="color: #1da1f2;"><i class="fab fa-twitter fa-2x"></i></a>
+                            <a href="#" style="color: #1877f2;"><i class="fab fa-facebook fa-2x"></i></a>
+                            <a href="#" style="color: #333;"><i class="fab fa-github fa-2x"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <div class="card">
+                        <h3><i class="fas fa-paper-plane"></i> Kirim Pesan</h3>
+                        <form style="margin-top: 15px;">
+                            <input type="text" placeholder="Nama Lengkap" required>
+                            <input type="email" placeholder="Email" required>
+                            <input type="text" placeholder="Subjek" required>
+                            <textarea placeholder="Pesan" rows="5" required></textarea>
+                            <button type="submit" class="btn" style="width: 100%;">Kirim Pesan</button>
+                        </form>
+                    </div>
+                    
+                    <div class="card">
+                        <h3><i class="fas fa-map-marked-alt"></i> Lokasi Maps</h3>
+                        <div style="background: #e9ecef; height: 200px; border-radius: 8px; display: flex; align-items: center; justify-content: center; margin-top: 15px;">
+                            <div style="text-align: center;">
+                                <i class="fas fa-map fa-3x" style="color: var(--primary);"></i>
+                                <p>Depok, Indonesia</p>
+                                <p>(Google Maps Integration)</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <h3><i class="fas fa-question-circle"></i> Pertanyaan Umum</h3>
+                        <div style="margin-top: 15px;">
+                            <p><strong>Q: Kapan respon pesan?</strong></p>
+                            <p>A: 1-2 jam di jam kerja</p>
+                            <hr style="margin: 10px 0;">
+                            <p><strong>Q: Ada konsultasi gratis?</strong></p>
+                            <p>A: Ya, 30 menit via Zoom</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p><strong>Portofolio Website</strong></p>
+        <p>© 2026 - Created By Ir. Naswan</p>
+        <p style="margin-top: 15px;">
+            <a href="#profile" style="color: #378fd1;">
+                <i class="fas fa-user"></i> Lihat Profil Saya
+            </a>
+        </p>
+    </footer>
+
+    <script>
+        // Navigation
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // Update active nav
+                document.querySelectorAll('nav a').forEach(l => l.classList.remove('active'));
+                this.classList.add('active');
+                
+                // Show section
+                const targetId = this.getAttribute('href');
+                document.querySelectorAll('section').forEach(section => {
+                    section.classList.remove('active');
+                });
+                document.querySelector(targetId).classList.add('active');
+                
+                // Scroll to top
+                window.scrollTo({top: 0, behavior: 'smooth'});
+            });
+        });
+        
+        // Form submission
+        document.querySelectorAll('form').forEach(form => {
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Terima kasih! Pesan Anda telah dikirim.');
+                this.reset();
+            });
+        });
+        
+        // Tombol "Lihat Profil Saya" di Home
+        document.querySelector('a.btn[href="#profile"]').addEventListener('click', function(e) {
+            e.preventDefault();
+            document.querySelectorAll('nav a').forEach(l => l.classList.remove('active'));
+            document.querySelector('a[href="#profile"]').classList.add('active');
+            document.querySelectorAll('section').forEach(s => s.classList.remove('active'));
+            document.getElementById('profile').classList.add('active');
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        });
+        
+        // Initialize
+        window.addEventListener('load', () => {
+            document.querySelector('#home').classList.add('active');
+        });
+    </script>
+</body>
+</html>
